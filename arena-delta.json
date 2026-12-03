@@ -6,85 +6,85 @@
   "boards": {
     "webdev": {
       "status": "baseline",
-      "snapshot_date": "2026-11-23",
+      "snapshot_date": "2026-12-02",
       "category": "overall",
       "limit": 15,
       "source": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/viewer/webdev/latest",
       "top": [
         {
-          "model": "Claude Fable 5.2 (xHigh)",
+          "model": "Claude Opus 5.5 (Max)",
           "rank": 1,
-          "rating": 1821.65433
+          "rating": 1817.37299
         },
         {
-          "model": "Claude Opus 5.5 (Max)",
+          "model": "Claude Fable 5.2 (xHigh)",
           "rank": 2,
-          "rating": 1820.352134
+          "rating": 1816.19666
         },
         {
           "model": "Claude Sonnet 5.5 (xHigh)",
           "rank": 3,
-          "rating": 1772.644766
-        },
-        {
-          "model": "Gemini 4 Carbon (High)",
-          "rank": 4,
-          "rating": 1768.977271
-        },
-        {
-          "model": "Gemini 4 Neon (xHigh)",
-          "rank": 5,
-          "rating": 1765.27387
-        },
-        {
-          "model": "GPT-6 Astra (Max)",
-          "rank": 6,
-          "rating": 1763.644715
+          "rating": 1771.474327
         },
         {
           "model": "GPT-6.2 Astra (Max)",
+          "rank": 4,
+          "rating": 1769.759477
+        },
+        {
+          "model": "GPT-6 Astra (Max)",
+          "rank": 5,
+          "rating": 1763.315065
+        },
+        {
+          "model": "Gemini 4 Carbon (High)",
+          "rank": 6,
+          "rating": 1759.730991
+        },
+        {
+          "model": "Gemini 4 Neon (xHigh)",
           "rank": 7,
-          "rating": 1760.672767
+          "rating": 1757.241427
         },
         {
           "model": "GPT-6.2 Sol (Max)",
           "rank": 8,
-          "rating": 1754.823286
+          "rating": 1750.772384
         },
         {
           "model": "Qwen4-Max (xHigh)",
           "rank": 9,
-          "rating": 1752.14421
+          "rating": 1750.13984
         },
         {
           "model": "GPT-6.1 Sol (Max)",
           "rank": 10,
-          "rating": 1744.730552
+          "rating": 1747.017248
         },
         {
           "model": "Claude Fable 5.1 (Max)",
           "rank": 11,
-          "rating": 1741.811056
+          "rating": 1742.159919
         },
         {
           "model": "Muse Wonder Full (Max)",
           "rank": 12,
-          "rating": 1723.512327
+          "rating": 1724.835048
         },
         {
           "model": "Claude Sonnet 5.5 (High)",
           "rank": 13,
-          "rating": 1715.418122
+          "rating": 1713.972188
         },
         {
           "model": "Gemini 4 Hydrogen (xHigh)",
           "rank": 14,
-          "rating": 1701.419619
+          "rating": 1700.273525
         },
         {
           "model": "Claude Opus 5 (Max)",
           "rank": 15,
-          "rating": 1691.577935
+          "rating": 1691.714143
         }
       ]
     },
@@ -174,7 +174,7 @@
     },
     "agent": {
       "status": "baseline",
-      "snapshot_date": "2026-11-22",
+      "snapshot_date": "2026-12-02",
       "category": "overall",
       "limit": 15,
       "source": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset",
@@ -186,77 +186,77 @@
         {
           "model": "Claude Fable 5.2 (Max)",
           "rank": 1,
-          "index_score": 1448.501667
+          "index_score": 1433.180123
         },
         {
           "model": "Claude Opus 5.5 (Max)",
           "rank": 2,
-          "index_score": 1342.073182
+          "index_score": 1350.464935
         },
         {
-          "model": "Gemini 4 Neon (High)",
+          "model": "Gemini 4 Neon (xHigh)",
           "rank": 3,
-          "index_score": 1331.394702
+          "index_score": 1313.32859
         },
         {
           "model": "Gemini 4 Carbon (High)",
           "rank": 4,
-          "index_score": 1304.07348
-        },
-        {
-          "model": "Claude Sonnet 5.5 (Max)",
-          "rank": 5,
-          "index_score": 1291.779664
+          "index_score": 1306.189112
         },
         {
           "model": "GPT-6 Astra (Max)",
+          "rank": 5,
+          "index_score": 1286.950776
+        },
+        {
+          "model": "Claude Sonnet 5.5 (Max)",
           "rank": 6,
-          "index_score": 1283.9444
+          "index_score": 1284.374205
         },
         {
           "model": "Claude Opus 5.5 (High)",
           "rank": 7,
-          "index_score": 1275.247138
-        },
-        {
-          "model": "GPT-6.2 Astra (Max)",
-          "rank": 8,
-          "index_score": 1274.528408
-        },
-        {
-          "model": "Gemini 4 Hydrogen (High)",
-          "rank": 9,
-          "index_score": 1271.794337
+          "index_score": 1278.104004
         },
         {
           "model": "Claude Fable 5.1 (Max)",
-          "rank": 10,
-          "index_score": 1265.289503
+          "rank": 8,
+          "index_score": 1273.62069
         },
         {
-          "model": "GPT-6.2 Sol (Max)",
-          "rank": 11,
-          "index_score": 1240.655057
+          "model": "Gemini 4 Hydrogen (xHigh)",
+          "rank": 9,
+          "index_score": 1262.580781
+        },
+        {
+          "model": "GPT-6.2 Astra (Max)",
+          "rank": 10,
+          "index_score": 1247.522538
         },
         {
           "model": "GPT-6.1 Sol (Max)",
+          "rank": 11,
+          "index_score": 1239.935012
+        },
+        {
+          "model": "Gemini 4 Argon (High)",
           "rank": 12,
-          "index_score": 1237.301603
+          "index_score": 1232.462379
         },
         {
           "model": "GPT-6.1 Terra (Max)",
           "rank": 13,
-          "index_score": 1229.949523
+          "index_score": 1231.587616
         },
         {
-          "model": "Gemini 4 Argon (High)",
+          "model": "GPT-6.2 Sol (Max)",
           "rank": 14,
-          "index_score": 1228.515131
+          "index_score": 1216.528118
         },
         {
-          "model": "Claude Sonnet 5.5 (High)",
+          "model": "GPT-6.1 Sol (Medium)",
           "rank": 15,
-          "index_score": 1201.758978
+          "index_score": 1204.938162
         }
       ]
     }
@@ -453,6 +453,62 @@
       "type": "score_change",
       "summary": "WebDev overall rating changes (rounded): Claude Sonnet 5.5 (xHigh) 1772→1773; Gemini 4 Neon (xHigh) 1766→1765; GPT-6.2 Astra (Max) 1759→1761; GPT-6.1 Sol (Max) 1744→1745; Muse Wonder Full (Max) 1723→1724; Claude Sonnet 5.5 (High) 1716→1715. The #5 Neon and #14 Hydrogen entries are now labeled xHigh instead of High.",
       "source": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/viewer/webdev/latest"
+    },
+    {
+      "id": "webdev-2026-12-02-glm-5-4-max",
+      "board": "webdev",
+      "date": "2026-12-02",
+      "type": "new_model",
+      "summary": "GLM-5.4 (Max) debuted at #17 in WebDev overall with an Elo rating of 1690 (1,585 votes).",
+      "source": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/viewer/webdev/latest"
+    },
+    {
+      "id": "webdev-2026-12-02-overall-rank",
+      "board": "webdev",
+      "date": "2026-12-02",
+      "type": "rank_move",
+      "summary": "WebDev overall rank changes within the top 15: Claude Opus 5.5 (Max) #2→#1; Claude Fable 5.2 (xHigh) #1→#2; GPT-6.2 Astra (Max) #7→#4; GPT-6 Astra (Max) #6→#5; Gemini 4 Carbon (High) #4→#6; Gemini 4 Neon (xHigh) #5→#7. Opus 5.5 leads Fable 5.2 by 1.18 Elo.",
+      "source": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/viewer/webdev/latest"
+    },
+    {
+      "id": "webdev-2026-12-02-overall-rating",
+      "board": "webdev",
+      "date": "2026-12-02",
+      "type": "score_change",
+      "summary": "WebDev overall Elo ratings (rounded): Claude Opus 5.5 (Max) 1820→1817; Claude Fable 5.2 (xHigh) 1822→1816; Claude Sonnet 5.5 (xHigh) 1773→1771; GPT-6.2 Astra (Max) 1761→1770; GPT-6 Astra (Max) 1764→1763; Gemini 4 Carbon (High) 1769→1760; Gemini 4 Neon (xHigh) 1765→1757; GPT-6.2 Sol (Max) 1755→1751; Qwen4-Max (xHigh) 1752→1750; GPT-6.1 Sol (Max) 1745→1747; Muse Wonder Full (Max) 1724→1725; Claude Sonnet 5.5 (High) 1715→1714; Gemini 4 Hydrogen (xHigh) 1701→1700.",
+      "source": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/viewer/webdev/latest"
+    },
+    {
+      "id": "agent-2026-12-02-glm-5-4-max",
+      "board": "agent",
+      "date": "2026-12-02",
+      "type": "new_model",
+      "summary": "GLM-5.4 (Max) debuted at #26 in Agent Arena Index overall with an index score of 1134 (2,579 sessions).",
+      "source": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/viewer/agent_capability/latest"
+    },
+    {
+      "id": "agent-2026-12-02-overall-top15",
+      "board": "agent",
+      "date": "2026-12-02",
+      "type": "top_15_change",
+      "summary": "Agent Arena Index overall: GPT-6.1 Sol (Medium) entered the top 15 at #15; Claude Sonnet 5.5 (High) left the top 15 (#15→#17).",
+      "source": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/viewer/agent_capability/latest"
+    },
+    {
+      "id": "agent-2026-12-02-overall-rank",
+      "board": "agent",
+      "date": "2026-12-02",
+      "type": "rank_move",
+      "summary": "Agent Arena Index overall rank changes within the top 15: GPT-6 Astra (Max) #6→#5; Claude Sonnet 5.5 (Max) #5→#6; Claude Fable 5.1 (Max) #10→#8; GPT-6.2 Astra (Max) #8→#10; GPT-6.1 Sol (Max) #12→#11; Gemini 4 Argon (High) #14→#12; GPT-6.2 Sol (Max) #11→#14.",
+      "source": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/viewer/agent_capability/latest"
+    },
+    {
+      "id": "agent-2026-12-02-overall-index-score",
+      "board": "agent",
+      "date": "2026-12-02",
+      "type": "score_change",
+      "summary": "Agent Arena Index overall index scores (rounded): Claude Fable 5.2 (Max) 1449→1433; Claude Opus 5.5 (Max) 1342→1350; Gemini 4 Neon (xHigh) 1331→1313; Gemini 4 Carbon (High) 1304→1306; GPT-6 Astra (Max) 1284→1287; Claude Sonnet 5.5 (Max) 1292→1284; Claude Opus 5.5 (High) 1275→1278; Claude Fable 5.1 (Max) 1265→1274; Gemini 4 Hydrogen (xHigh) 1272→1263; GPT-6.2 Astra (Max) 1275→1248; GPT-6.1 Sol (Max) 1237→1240; Gemini 4 Argon (High) 1229→1232; GPT-6.1 Terra (Max) 1230→1232; GPT-6.2 Sol (Max) 1241→1217. Gemini 4 Neon and Hydrogen now display xHigh instead of High.",
+      "source": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/viewer/agent_capability/latest"
     }
   ]
 }
