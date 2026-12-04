@@ -174,7 +174,7 @@
     },
     "agent": {
       "status": "baseline",
-      "snapshot_date": "2026-12-02",
+      "snapshot_date": "2026-12-03",
       "category": "overall",
       "limit": 15,
       "source": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset",
@@ -186,77 +186,77 @@
         {
           "model": "Claude Fable 5.2 (Max)",
           "rank": 1,
-          "index_score": 1433.180123
+          "index_score": 1435.295727
         },
         {
           "model": "Claude Opus 5.5 (Max)",
           "rank": 2,
-          "index_score": 1350.464935
+          "index_score": 1350.745712
         },
         {
           "model": "Gemini 4 Neon (xHigh)",
           "rank": 3,
-          "index_score": 1313.32859
+          "index_score": 1313.276279
         },
         {
           "model": "Gemini 4 Carbon (High)",
           "rank": 4,
-          "index_score": 1306.189112
+          "index_score": 1305.190701
         },
         {
           "model": "GPT-6 Astra (Max)",
           "rank": 5,
-          "index_score": 1286.950776
+          "index_score": 1283.327308
         },
         {
           "model": "Claude Sonnet 5.5 (Max)",
           "rank": 6,
-          "index_score": 1284.374205
+          "index_score": 1280.640112
         },
         {
           "model": "Claude Opus 5.5 (High)",
           "rank": 7,
-          "index_score": 1278.104004
+          "index_score": 1277.359812
         },
         {
           "model": "Claude Fable 5.1 (Max)",
           "rank": 8,
-          "index_score": 1273.62069
+          "index_score": 1272.170121
         },
         {
           "model": "Gemini 4 Hydrogen (xHigh)",
           "rank": 9,
-          "index_score": 1262.580781
+          "index_score": 1262.506543
         },
         {
           "model": "GPT-6.2 Astra (Max)",
           "rank": 10,
-          "index_score": 1247.522538
+          "index_score": 1244.300339
         },
         {
           "model": "GPT-6.1 Sol (Max)",
           "rank": 11,
-          "index_score": 1239.935012
-        },
-        {
-          "model": "Gemini 4 Argon (High)",
-          "rank": 12,
-          "index_score": 1232.462379
+          "index_score": 1238.306217
         },
         {
           "model": "GPT-6.1 Terra (Max)",
+          "rank": 12,
+          "index_score": 1232.289388
+        },
+        {
+          "model": "Gemini 4 Argon (High)",
           "rank": 13,
-          "index_score": 1231.587616
+          "index_score": 1230.824961
         },
         {
           "model": "GPT-6.2 Sol (Max)",
           "rank": 14,
-          "index_score": 1216.528118
+          "index_score": 1216.145733
         },
         {
           "model": "GPT-6.1 Sol (Medium)",
           "rank": 15,
-          "index_score": 1204.938162
+          "index_score": 1206.037516
         }
       ]
     }
@@ -509,6 +509,30 @@
       "type": "score_change",
       "summary": "Agent Arena Index overall index scores (rounded): Claude Fable 5.2 (Max) 1449→1433; Claude Opus 5.5 (Max) 1342→1350; Gemini 4 Neon (xHigh) 1331→1313; Gemini 4 Carbon (High) 1304→1306; GPT-6 Astra (Max) 1284→1287; Claude Sonnet 5.5 (Max) 1292→1284; Claude Opus 5.5 (High) 1275→1278; Claude Fable 5.1 (Max) 1265→1274; Gemini 4 Hydrogen (xHigh) 1272→1263; GPT-6.2 Astra (Max) 1275→1248; GPT-6.1 Sol (Max) 1237→1240; Gemini 4 Argon (High) 1229→1232; GPT-6.1 Terra (Max) 1230→1232; GPT-6.2 Sol (Max) 1241→1217. Gemini 4 Neon and Hydrogen now display xHigh instead of High.",
       "source": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/viewer/agent_capability/latest"
+    },
+    {
+      "id": "agent-2026-12-03-minimax-m4",
+      "board": "agent",
+      "date": "2026-12-03",
+      "type": "new_model",
+      "summary": "MiniMax-M4 debuted at #17 in Agent Arena Index overall with an index score of 1194 (3,894 sessions).",
+      "source": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/viewer/agent_capability/latest?p=0"
+    },
+    {
+      "id": "agent-2026-12-03-overall-rank",
+      "board": "agent",
+      "date": "2026-12-03",
+      "type": "rank_move",
+      "summary": "Agent Arena Index overall rank changes within the top 15: GPT-6.1 Terra (Max) #13→#12; Gemini 4 Argon (High) #12→#13.",
+      "source": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/viewer/agent_capability/latest?p=0"
+    },
+    {
+      "id": "agent-2026-12-03-overall-index-score",
+      "board": "agent",
+      "date": "2026-12-03",
+      "type": "score_change",
+      "summary": "Agent Arena Index overall index scores (rounded): Claude Fable 5.2 (Max) 1433→1435; Claude Opus 5.5 (Max) 1350→1351; Gemini 4 Carbon (High) 1306→1305; GPT-6 Astra (Max) 1287→1283; Claude Sonnet 5.5 (Max) 1284→1281; Claude Opus 5.5 (High) 1278→1277; Claude Fable 5.1 (Max) 1274→1272; GPT-6.2 Astra (Max) 1248→1244; GPT-6.1 Sol (Max) 1240→1238; Gemini 4 Argon (High) 1232→1231; GPT-6.2 Sol (Max) 1217→1216; GPT-6.1 Sol (Medium) 1205→1206.",
+      "source": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/viewer/agent_capability/latest?p=0"
     }
   ]
 }
