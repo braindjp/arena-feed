@@ -565,6 +565,22 @@
       "type": "score_change",
       "summary": "Agent Arena Index overall index scores (rounded): Claude Opus 5.5 (Max) 1351→1348; Gemini 4 Neon (xHigh) 1313→1314; GPT-6 Astra (Max) 1283→1282; Claude Opus 5.5 (High) 1277→1276; Gemini 4 Hydrogen (xHigh) 1263→1262; GPT-6.2 Astra (Max) 1244→1236; Gemini 4 Argon (High) 1231→1232; GPT-6.2 Sol (Max) 1216→1214; GPT-6.1 Sol (Medium) 1206→1207.",
       "source": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/viewer/agent_capability/latest?p=0"
+    },
+    {
+      "id": "webdev-2026-12-04-qwen4-35b-a3b",
+      "board": "webdev",
+      "date": "2026-12-04",
+      "type": "new_model",
+      "summary": "Qwen4-35B-A3B debuted at #56 in WebDev overall with an Elo rating of 1563 (1,017 votes).",
+      "source": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/viewer/webdev/latest?p=0"
+    },
+    {
+      "id": "agent-2026-12-04-qwen4-35b-a3b",
+      "board": "agent",
+      "date": "2026-12-04",
+      "type": "new_model",
+      "summary": "Qwen4-35B-A3B debuted at #46 in Agent Arena Index overall with an index score of 1087 (4,502 sessions).",
+      "source": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/viewer/agent_capability/latest?p=0"
     }
   ]
 }
