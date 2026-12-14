@@ -6,85 +6,85 @@
   "boards": {
     "webdev": {
       "status": "baseline",
-      "snapshot_date": "2026-12-10",
+      "snapshot_date": "2026-12-13",
       "category": "overall",
       "limit": 15,
       "source": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/viewer/webdev/latest",
       "top": [
         {
-          "model": "Claude Opus 5.5 (Max)",
+          "model": "GPT-6.3 Astra (Max)",
           "rank": 1,
-          "rating": 1817.36233
+          "rating": 1951.279963
+        },
+        {
+          "model": "Claude Opus 5.5 (Max)",
+          "rank": 2,
+          "rating": 1817.667925
         },
         {
           "model": "Claude Fable 5.2 (xHigh)",
-          "rank": 2,
-          "rating": 1815.492668
+          "rank": 3,
+          "rating": 1816.702422
         },
         {
           "model": "GPT-6.2 Astra (Max)",
-          "rank": 3,
-          "rating": 1772.242951
+          "rank": 4,
+          "rating": 1773.998699
         },
         {
           "model": "Claude Sonnet 5.5 (xHigh)",
-          "rank": 4,
-          "rating": 1771.628426
+          "rank": 5,
+          "rating": 1770.989493
         },
         {
           "model": "GPT-6 Astra (Max)",
-          "rank": 5,
-          "rating": 1764.678141
-        },
-        {
-          "model": "Gemini 4 Neon (xHigh)",
           "rank": 6,
-          "rating": 1761.012839
+          "rating": 1765.230652
         },
         {
           "model": "Gemini 4 Carbon (High)",
           "rank": 7,
-          "rating": 1758.327768
+          "rating": 1759.154928
+        },
+        {
+          "model": "Gemini 4 Neon (xHigh)",
+          "rank": 8,
+          "rating": 1757.013577
         },
         {
           "model": "GPT-6.2 Sol (Max)",
-          "rank": 8,
-          "rating": 1752.618014
+          "rank": 9,
+          "rating": 1753.909416
         },
         {
           "model": "GPT-6.1 Sol (Max)",
-          "rank": 9,
-          "rating": 1748.281078
+          "rank": 10,
+          "rating": 1749.09592
         },
         {
           "model": "Claude Fable 5.1 (Max)",
-          "rank": 10,
-          "rating": 1742.453735
+          "rank": 11,
+          "rating": 1742.770463
         },
         {
           "model": "Qwen4-Max (xHigh)",
-          "rank": 11,
-          "rating": 1740.946834
+          "rank": 12,
+          "rating": 1740.844959
         },
         {
           "model": "MiniMax-M4",
-          "rank": 12,
-          "rating": 1732.346886
+          "rank": 13,
+          "rating": 1732.82411
+        },
+        {
+          "model": "MAI-Code-2.1",
+          "rank": 14,
+          "rating": 1726.494871
         },
         {
           "model": "Muse Wonder Full (Max)",
-          "rank": 13,
-          "rating": 1722.591049
-        },
-        {
-          "model": "Claude Sonnet 5.5 (High)",
-          "rank": 14,
-          "rating": 1711.383916
-        },
-        {
-          "model": "Gemini 4 Hydrogen (xHigh)",
           "rank": 15,
-          "rating": 1700.480592
+          "rating": 1722.18963
         }
       ]
     },
@@ -725,6 +725,38 @@
       "type": "score_change",
       "summary": "Agent Arena Index overall index scores (rounded): Claude Fable 5.2 (Max) 1433→1431; Gemini 4 Neon (xHigh) 1310→1318; Gemini 4 Carbon (High) 1312→1309; Claude Fable 5.1 (Max) 1273→1278; Claude Sonnet 5.5 (Max) 1286→1276; Gemini 4 Hydrogen (xHigh) 1270→1266; GPT-6 Astra (Max) 1270→1261; GPT-6.1 Terra (Max) 1236→1237; GPT-6.1 Sol (Max) 1237→1236; GPT-6.2 Astra (Max) 1232→1231; Gemini 4 Argon (High) 1230→1227; Claude Sonnet 5.5 (High) 1206→1212.",
       "source": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/viewer/agent_capability/latest?p=0"
+    },
+    {
+      "id": "webdev-2026-12-13-gpt-6-3-astra-max",
+      "board": "webdev",
+      "date": "2026-12-13",
+      "type": "new_model",
+      "summary": "GPT-6.3 Astra (Max) debuted at #1 in the ranked WebDev overall board: 1,951 Elo from 1,576 votes. It led Claude Opus 5.5 (Max) by about 134 Elo; the published confidence intervals do not overlap.",
+      "source": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/viewer/webdev/latest?p=0"
+    },
+    {
+      "id": "webdev-2026-12-13-overall-top15",
+      "board": "webdev",
+      "date": "2026-12-13",
+      "type": "top_15_change",
+      "summary": "WebDev overall top 15: GPT-6.3 Astra (Max) entered at #1 and MAI-Code-2.1 at #14 (1,726 Elo). Claude Sonnet 5.5 (High) #14→#16 and Gemini 4 Hydrogen (xHigh) #15→#17 left the top 15.",
+      "source": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/viewer/webdev/latest?p=0"
+    },
+    {
+      "id": "webdev-2026-12-13-overall-rank",
+      "board": "webdev",
+      "date": "2026-12-13",
+      "type": "rank_move",
+      "summary": "WebDev overall rank changes within the top 15: Claude Opus 5.5 (Max) #1→#2; Claude Fable 5.2 (xHigh) #2→#3; GPT-6.2 Astra (Max) #3→#4; Claude Sonnet 5.5 (xHigh) #4→#5; GPT-6 Astra (Max) #5→#6; Gemini 4 Neon (xHigh) #6→#8; GPT-6.2 Sol (Max) #8→#9; GPT-6.1 Sol (Max) #9→#10; Claude Fable 5.1 (Max) #10→#11; Qwen4-Max (xHigh) #11→#12; MiniMax-M4 #12→#13; Muse Wonder Full (Max) #13→#15.",
+      "source": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/viewer/webdev/latest?p=0"
+    },
+    {
+      "id": "webdev-2026-12-13-overall-rating",
+      "board": "webdev",
+      "date": "2026-12-13",
+      "type": "score_change",
+      "summary": "WebDev overall Elo ratings (rounded): Claude Opus 5.5 (Max) 1817→1818; Claude Fable 5.2 (xHigh) 1815→1817; GPT-6.2 Astra (Max) 1772→1774; Claude Sonnet 5.5 (xHigh) 1772→1771; Gemini 4 Carbon (High) 1758→1759; Gemini 4 Neon (xHigh) 1761→1757; GPT-6.2 Sol (Max) 1753→1754; GPT-6.1 Sol (Max) 1748→1749; Claude Fable 5.1 (Max) 1742→1743; MiniMax-M4 1732→1733; Muse Wonder Full (Max) 1723→1722.",
+      "source": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/viewer/webdev/latest?p=0"
     }
   ]
 }
