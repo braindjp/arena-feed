@@ -757,6 +757,14 @@
       "type": "score_change",
       "summary": "WebDev overall Elo ratings (rounded): Claude Opus 5.5 (Max) 1817→1818; Claude Fable 5.2 (xHigh) 1815→1817; GPT-6.2 Astra (Max) 1772→1774; Claude Sonnet 5.5 (xHigh) 1772→1771; Gemini 4 Carbon (High) 1758→1759; Gemini 4 Neon (xHigh) 1761→1757; GPT-6.2 Sol (Max) 1753→1754; GPT-6.1 Sol (Max) 1748→1749; Claude Fable 5.1 (Max) 1742→1743; MiniMax-M4 1732→1733; Muse Wonder Full (Max) 1723→1722.",
       "source": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/viewer/webdev/latest?p=0"
+    },
+    {
+      "id": "agent-2026-12-12-deepseek-v4-1-flash-20261017-max",
+      "board": "agent",
+      "date": "2026-12-12",
+      "type": "new_model",
+      "summary": "Arena announced DeepSeek-V4.1-Flash-20261017 (Max) for the Agent Arena Index on Dec 15. The licensed Dec 12 snapshot lists it at #41 overall, with an index score of 1097 from 138,611 sessions. This is the 1017 version, not Flash 1214.",
+      "source": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/viewer/agent_capability/latest?p=0"
     }
   ]
 }
