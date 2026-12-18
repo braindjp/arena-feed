@@ -837,6 +837,14 @@
       "type": "score_change",
       "summary": "Style-controlled Text overall Elo ratings (rounded): Gemini 4 Carbon (High) 1527→1528; Gemini 4 Argon (High) 1520→1523; Muse Wonder (Max) 1512→1513; Claude Fable 5.2 (Max) 1502→1507; Claude Opus 5.5 (High) 1507→1504; Claude Fable 5.1 (Max) 1502→1500; Muse Spark 1.3 (Max) 1498→1497; Gemini 3.8 Flash (High) 1498→1496.",
       "source": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/viewer/text_style_control/latest"
+    },
+    {
+      "id": "agent-2026-12-17-scoring-and-tool-use-refresh",
+      "board": "agent",
+      "date": "2026-12-17",
+      "type": "methodology",
+      "summary": "Arena now adjusts Agent scores by comparing models against the field on the same day. The Tool Use Index replaced Bash Reliability with six operation-level signals; its weight in the overall Agent Index is unchanged. The first verified snapshot under the new method is a new baseline, not evidence of rank or score moves against Dec 15.",
+      "source": "https://arena.ai/company/leaderboard-changelog"
     }
   ]
 }
