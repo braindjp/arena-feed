@@ -174,89 +174,89 @@
     },
     "agent": {
       "status": "baseline",
-      "snapshot_date": "2026-12-15",
+      "snapshot_date": "2026-12-17",
       "category": "overall",
       "limit": 15,
-      "source": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset",
+      "source": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/viewer/agent_capability/latest",
       "dataset_subset": "agent_capability",
       "metric": "index_score",
-      "methodology": "anchored_agent_arena_index",
+      "methodology": "anchored_agent_arena_index_same_day_adjusted_2026-12-17",
       "changelog_source": "https://arena.ai/company/leaderboard-changelog",
       "top": [
         {
           "model": "Claude Fable 5.2 (Max)",
           "rank": 1,
-          "index_score": 1432.548848
-        },
-        {
-          "model": "Claude Opus 5.5 (Max)",
-          "rank": 2,
-          "index_score": 1361.375166
+          "index_score": 1448.656303
         },
         {
           "model": "GPT-6.3 Astra (Max)",
+          "rank": 2,
+          "index_score": 1394.28906
+        },
+        {
+          "model": "Claude Opus 5.5 (Max)",
           "rank": 3,
-          "index_score": 1339.80084
+          "index_score": 1377.775226
         },
         {
           "model": "Gemini 4 Neon (xHigh)",
           "rank": 4,
-          "index_score": 1330.814245
+          "index_score": 1343.62742
         },
         {
           "model": "Gemini 4 Carbon (High)",
           "rank": 5,
-          "index_score": 1309.562663
+          "index_score": 1314.505886
+        },
+        {
+          "model": "GPT-6.3 Astra (Medium)",
+          "rank": 6,
+          "index_score": 1313.901986
         },
         {
           "model": "Claude Opus 5.5 (High)",
-          "rank": 6,
-          "index_score": 1280.691343
+          "rank": 7,
+          "index_score": 1283.320447
         },
         {
           "model": "Claude Sonnet 5.5 (Max)",
-          "rank": 7,
-          "index_score": 1277.32455
+          "rank": 8,
+          "index_score": 1280.465939
         },
         {
           "model": "Claude Fable 5.1 (Max)",
-          "rank": 8,
-          "index_score": 1267.110459
+          "rank": 9,
+          "index_score": 1266.23055
         },
         {
           "model": "Gemini 4 Hydrogen (xHigh)",
-          "rank": 9,
-          "index_score": 1266.541799
+          "rank": 10,
+          "index_score": 1265.236421
         },
         {
           "model": "GPT-6 Astra (Max)",
-          "rank": 10,
-          "index_score": 1260.357867
-        },
-        {
-          "model": "GPT-6.1 Terra (Max)",
           "rank": 11,
-          "index_score": 1236.284273
-        },
-        {
-          "model": "GPT-6.1 Sol (Max)",
-          "rank": 12,
-          "index_score": 1233.808875
+          "index_score": 1259.375794
         },
         {
           "model": "GPT-6.2 Astra (Max)",
-          "rank": 13,
-          "index_score": 1231.123895
+          "rank": 12,
+          "index_score": 1245.10327
         },
         {
-          "model": "Gemini 4 Argon (High)",
+          "model": "GPT-6.1 Terra (Max)",
+          "rank": 13,
+          "index_score": 1234.156943
+        },
+        {
+          "model": "GPT-6.1 Sol (Max)",
           "rank": 14,
-          "index_score": 1228.077218
+          "index_score": 1233.879494
         },
         {
           "model": "Claude Sonnet 5.5 (High)",
           "rank": 15,
-          "index_score": 1218.443523
+          "index_score": 1229.542698
         }
       ]
     }
