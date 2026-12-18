@@ -845,6 +845,14 @@
       "type": "methodology",
       "summary": "Arena now adjusts Agent scores by comparing models against the field on the same day. The Tool Use Index replaced Bash Reliability with six operation-level signals; its weight in the overall Agent Index is unchanged. The first verified snapshot under the new method is a new baseline, not evidence of rank or score moves against Dec 15.",
       "source": "https://arena.ai/company/leaderboard-changelog"
+    },
+    {
+      "id": "agent-2026-12-18-gemini-4-helium-xhigh",
+      "board": "agent",
+      "date": "2026-12-18",
+      "type": "new_model",
+      "summary": "Arena announced Gemini 4 Helium (xHigh) on the Agent Arena Index. Its rank and score are pending verification in the licensed dataset.",
+      "source": "https://arena.ai/company/leaderboard-changelog"
     }
   ]
 }
