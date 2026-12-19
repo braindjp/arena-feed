@@ -853,6 +853,22 @@
       "type": "new_model",
       "summary": "Arena announced Gemini 4 Helium (xHigh) on the Agent Arena Index. Its rank and score are pending verification in the licensed dataset.",
       "source": "https://arena.ai/company/leaderboard-changelog"
+    },
+    {
+      "id": "agent-2026-12-18-mistral-5-flash-max",
+      "board": "agent",
+      "date": "2026-12-18",
+      "type": "new_model",
+      "summary": "Arena announced Mistral 5 Flash (Max) on the Agent Arena Index. Its rank and score are pending verification in the licensed dataset.",
+      "source": "https://arena.ai/company/leaderboard-changelog"
+    },
+    {
+      "id": "agent-2026-12-18-mistral-5-nano-max",
+      "board": "agent",
+      "date": "2026-12-18",
+      "type": "new_model",
+      "summary": "Arena announced Mistral 5 Nano (Max) on the Agent Arena Index. Its rank and score are pending verification in the licensed dataset.",
+      "source": "https://arena.ai/company/leaderboard-changelog"
     }
   ]
 }
